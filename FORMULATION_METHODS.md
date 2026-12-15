@@ -4,7 +4,7 @@
 
 This calculator was developed from our fabrication workflow for chitosan-based monomaterial bilayers designed for bidirectional actuation in response to pH. It simplifies formulation and batch preparation, a time-consuming part of fabrication, and can also support other chitosan bilayer film formulations based on the same material system.
 
-Chitosan is the film-forming biopolymer, acetic acid facilitates its dissolution, glycerine acts as a plasticizer, and citric acid is used as a crosslinking agent (Guerrero et al., 2019). The calculator allows different citric acid loadings to be selected for each layer prepared from a common base mixture.
+Chitosan is the film-forming biopolymer, acetic acid facilitates its dissolution, glycerine acts as a plasticizer, and citric acid is used as a crosslinking agent. The calculator allows different citric acid loadings to be selected for each layer prepared from a common base mixture.
 
 The preparation of the acidified solvent was informed by the methodology described by Kumar et al. (2022) for a chitosan/carboxymethyl cellulose (CS/CMC) bilayer system, as recorded in our experimental protocol. To support accessible fabrication, the calculator accommodates different acetic acid sources, including locally available white vinegar and vinegar essence.
 
